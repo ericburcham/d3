@@ -56,11 +56,11 @@ The fastest way to get started (and get help) with D3 is on [Observable](https:/
 
 As a more complete example, try one of these starter templates:
 
-* [Area chart](https://observablehq.com/@d3/area-chart/2?intent=fork)
-* [Bar chart](https://observablehq.com/@d3/bar-chart/2?intent=fork)
-* [Donut chart](https://observablehq.com/@d3/donut-chart/2?intent=fork)
-* [Histogram](https://observablehq.com/@d3/histogram/2?intent=fork)
-* [Line chart](https://observablehq.com/@d3/line-chart/2?intent=fork)
+* [Area chart](https://observablehq.com/@d3/area-chart/2)
+* [Bar chart](https://observablehq.com/@d3/bar-chart/2)
+* [Donut chart](https://observablehq.com/@d3/donut-chart/2)
+* [Histogram](https://observablehq.com/@d3/histogram/2)
+* [Line chart](https://observablehq.com/@d3/line-chart/2)
 
 See the [D3 gallery](https://observablehq.com/@d3/gallery) for more forkable examples.
 
@@ -419,4 +419,4 @@ Svelte’s reactive statements (`$:`) pair nicely with D3 [data joins](./d3-sele
 ```
 :::
 
-<p style="margin-top: -1em;"><a href="https://svelte.dev/repl/ff3bf3c7ca454d53913c0c33af0c1250?version=3.59.1" style="font-size: smaller;" target="_blank">REPL ↗︎</a></p>
+<p style="margin-top: -1em;"><a href="https://svelte.dev/playground/8722c32f4e1a44a98e3a3fc8a095b2d7?version=5.16.0" style="font-size: smaller;" target="_blank">REPL ↗︎</a></p>
